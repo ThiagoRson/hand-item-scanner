@@ -1,0 +1,15 @@
+# Segredos / chaves de API (NUNCA subir!)
+.env
+
+# Ambiente virtual e cache Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pesos de modelos e arquivos gerados localmente
+*.pt
+anotacoes.txt
+
+.DS_Store
+Thumbs.db
